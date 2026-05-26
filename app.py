@@ -7,6 +7,7 @@ st.set_page_config(
 )
 
 st.markdown("""
+            
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
 <style>
@@ -43,9 +44,15 @@ img {
 
 
 st.title("Cirebon Uncovered: A cultural journey")
+st.write("""
+         This website introduces the beauty of Cirebon through its traditional culinary, history, and culture. 
+You can explore famous local foods, discover cultural heritage such as Tari Topeng Cirebon, 
+and learn more about one of Indonesia’s unique historical cities.
+         """)
+st.divider() 
 
 st.image(
-    "https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.batiqa.com%2Fid%2Fhotels%2Fcirebon%2Fread-article%2FSehari-di-Cirebon-Itinerary-Wisata-untuk-Traveler-On-Budget&ved=0CBYQjRxqFwoTCPCj-PnE1JQDFQAAAAAdAAAAABAh&opi=89978449",
+    "https://asset.kompas.com/crops/vwRe-ykUirETC5jZ-LWYBVWkdQc=/0x0:780x390/1200x800/data/photo/2019/06/27/4017825483.jpg",
     use_container_width=True
 )
 
@@ -63,4 +70,4 @@ This website will help you explore the hidden side of Cirebon.
 Use the sidebar to navigate through pages.
 """)
 
-st.info("by Aisyah Putri")
+st.info("Enjoy your journey through the rich traditions of Cirebon!")
