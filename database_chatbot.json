@@ -1,0 +1,92 @@
+{
+    "cirebon_information": {
+
+        "history": [
+            {
+                "title": "Keraton Kasepuhan",
+                "description": "Keraton Kasepuhan is the oldest royal palace in Cirebon and became the center of the Cirebon Sultanate.",
+                "location": "Cirebon, West Java"
+            },
+
+            {
+                "title": "Sunan Gunung Jati",
+                "description": "Sunan Gunung Jati was one of the Wali Songo who spread Islam in West Java.",
+                "location": "Cirebon, West Java"
+            }
+        ],
+
+        "culture": [
+            {
+                "name": "Batik Mega Mendung",
+                "description": "Mega Mendung is a famous batik motif from Cirebon inspired by cloud patterns.",
+                "meaning": "Symbolizes calmness and patience."
+            },
+
+            {
+                "name": "Topeng Dance",
+                "description": "Traditional Cirebon mask dance performed during cultural events.",
+                "meaning": "Represents different human emotions and personalities."
+            }
+        ],
+
+        "culinary": [
+            {
+                "food": "Empal Gentong",
+                "description": "Traditional beef curry cooked in a clay pot.",
+                "recommended_place": "Empal Gentong H. Apud"
+            },
+
+            {
+                "food": "Nasi Jamblang",
+                "description": "Rice wrapped in teak leaves with many side dishes.",
+                "recommended_place": "Nasi Jamblang Mang Dul"
+            },
+
+            {
+                "food": "Tahu Gejrot",
+                "description": "Fried tofu served with sweet spicy sauce.",
+                "recommended_place": "Tahu Gejrot Kanoman"
+            }
+        ],
+
+        "tourism": [
+            {
+                "place": "Sunyaragi Cave Park",
+                "description": "Historical cave park used by royal families for meditation.",
+                "location": "Kesambi, Cirebon"
+            },
+
+            {
+                "place": "Keraton Kasepuhan",
+                "description": "One of the most iconic cultural landmarks in Cirebon.",
+                "location": "Lemahwungkuk, Cirebon"
+            }
+        ]
+    },
+
+    "menu_navigation": [
+        {
+            "id": "home",
+            "label": "Home",
+            "page": "app.py"
+        },
+
+        {
+            "id": "history",
+            "label": "Culture and History",
+            "page": "pages/culture and history.py"
+        },
+
+        {
+            "id": "culinary",
+            "label": "Traditional Culinary",
+            "page": "pages/culinary.py"
+        },
+
+        {
+            "id": "chatbot",
+            "label": "AI Chatbot",
+            "page": "pages/chatbot.py"
+        }
+    ]
+}

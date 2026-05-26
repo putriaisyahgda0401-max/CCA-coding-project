@@ -1,0 +1,7 @@
+venvstreamlit
+.venvstreamlit
+.env
+.streamlit/secrets.toml
+.streamlit
+.streamlit\secrets.toml
+secrets.toml
